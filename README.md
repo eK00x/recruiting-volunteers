@@ -20,6 +20,6 @@ The root level contains the following main folders:
 Other files at the root level include:  
 
 - `README.md` – This readme file  
-- `poster-template.pptx` – Template for the project poster  
+- `Poster.pdf` – Project poster  
 
 This structure provides a clear overview of all project materials and makes it easy to navigate the repository.
