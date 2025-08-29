@@ -15,7 +15,7 @@ The root level contains the following main folders:
     - `02_Prototype_Test_Guides/` – Contains guides that explain how the prototype was tested by participants.  
     - `03_Consent_Form_Testing/` – Contains the consent forms in English and German used during testing.  
     - `04_Filled_Out_Feedback_Forms/` – Contains the completed feedback forms collected from participants, renamed and organized for clarity.  
-
+    - `Evaluation_user_tests.xlsx` – Excel file summarizing and evaluating the user tests.  
 
 Other files at the root level include:  
 
